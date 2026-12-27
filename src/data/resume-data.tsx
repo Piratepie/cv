@@ -15,8 +15,7 @@ export const RESUME_DATA = {
   about: "Full Stack Engineer and agile advocate",
   summary:
     "Full stack software engineer with a passion for agile and the creative freedom it promotes. I'm a real teamplayer who's always out to improve the way we work and the products we build. Besides my passion for software engineering, I'm also socially engaged and always looking for ways to improve the world around me.",
-  avatarUrl:
-    "https://media.licdn.com/dms/image/v2/D4D03AQEwEcCyAfBt8w/profile-displayphoto-shrink_800_800/B4DZSyw9Q8GcAc-/0/1738165967128?e=1759968000&v=beta&t=nSJipgqhX-AVDoX1rOiQdyGW5jMdXbiN1WjNr__brgg",
+  avatarUrl: "/avatar.jpg",
   personalWebsiteUrl: "https://www.jasperdebie.dev/",
   contact: {
     // email: "",
@@ -41,10 +40,16 @@ export const RESUME_DATA = {
   },
   education: [
     {
-      school: "Universiteit van Amsterdam",
-      degree: "Master's degree, Software Engineering",
-      start: "2024",
+      school: "Amsterdam University of Applied Sciences",
+      degree: "Master's degree, Digital Driven Business",
+      start: "2026",
       end: "2027",
+    },
+    {
+      school: "Universiteit van Amsterdam",
+      degree: "Pre-master's degree, Software Engineering",
+      start: "2024",
+      end: "2026",
     },
     {
       school: "HU University of Applied Sciences Utrecht",
